@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-12-02",
+  "google": {
+    "index": 6,
+    "cid": "1706440966764314505",
+    "name": "Bistro KAWANO",
+    "address": "〒605-0801 京都府京都市東山区宮川筋４丁目３２１−６",
+    "phone": "075-531-3837",
+    "hours": "昼11:30〜14:30（最終入店13:00）／夜17:30〜21:00（最終入店19:00）",
+    "closed": "火曜日・不定休"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=1706440966764314505",
+    "https://bistrokawano-gion.owst.jp/",
+    "https://bistrokawano-gion.owst.jp/seats",
+    "https://bistrokawano-gion.owst.jp/courses/212791040",
+    "https://bistrokawano-gion.owst.jp/courses/212840429",
+    "https://bistrokawano-gion.owst.jp/menu",
+    "https://www.instagram.com/bistro_kawano/"
+  ],
+  "photoSource": {
+    "folder": "1gT8dAN9SfiHA5dPLyzHhbeT7noMbxzNl",
+    "hero": {
+      "driveId": "1mQg0PZHsSgpvs-xiI6MirW5LebjE4Ycm",
+      "title": "IMG_6109.JPG",
+      "width": 1477,
+      "height": 1108
+    },
+    "detail": {
+      "driveId": "1LaRJC3HKzqY6xyOsMqY6NpWWewE8GVT6",
+      "title": "IMG_5699.PNG",
+      "width": 1179,
+      "height": 835
+    }
+  },
+  "omissions": [
+    "料理・ドリンクのラストオーダーは最終入店と区別し、Google確認済みの最終入店を掲載。",
+    "トップとコース一覧で品数が異なるお任せコースは採用しない。",
+    "期間限定Xmas・年末年始価格は通常価格として掲載しない。"
+  ],
+  "sourcePriority": "Google Maps current public name and basic fields; official and booking pages for details",
+  "instagramDirectProfileVerified": true
+}
